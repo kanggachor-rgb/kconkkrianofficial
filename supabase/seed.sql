@@ -1,0 +1,9 @@
+-- Opsional: isi baju contoh supaya halaman langsung terlihat berisi.
+-- Jalankan setelah schema.sql. Hapus nanti dari halaman admin.
+
+insert into public.products (name, category, price, description, material, care, colors, sizes, size_chart, shape) values
+('Kemeja Linen Pasir', 'Atasan', 245000, 'Kemeja potongan longgar dengan kancing penuh dan saku dada. Nyaman dipakai seharian.', 'Linen campur katun, adem dan jatuh', 'Cuci tangan atau mesin mode lembut', '[["Pasir","#C9B59A"],["Putih tulang","#EDE6DA"],["Hijau sage","#8FA58B"]]', '{S,M,L,XL}', '[["S",98,68],["M",104,70],["L",110,72],["XL",116,74]]', 'shirt'),
+('Dress Maxi Kirana', 'Dress', 389000, 'Dress panjang dengan karet pinggang dan lengan balon. Busui friendly dengan resleting depan.', 'Crinkle airflow, tidak perlu disetrika', 'Cuci mesin air dingin, jemur dibalik', '[["Plum","#7A3B69"],["Hitam","#2B2530"]]', '{S,M,L,XL}', '[["S",96,128],["M",102,130],["L",108,132],["XL",114,134]]', 'dress'),
+('Celana Kulot Rami', 'Bawahan', 219000, 'Kulot panjang dengan pinggang karet belakang dan dua saku samping. Jatuhnya rapi.', 'Rami tebal berlapis furing', 'Cuci terpisah, setrika suhu sedang', '[["Cokelat susu","#B39A86"],["Navy","#2F3E5C"],["Abu batu","#8A8F96"]]', '{S,M,L,XL}', '[["S",66,92],["M",70,94],["L",74,96],["XL",78,98]]', 'kulot'),
+('Blazer Oversize Aruna', 'Outer', 459000, 'Blazer potongan lurus dengan bahu turun dan dua saku depan.', 'Woolpeach, tebal dan tidak mudah kusut', 'Dry clean atau cuci tangan', '[["Hitam","#2B2530"],["Krem","#D8CBB8"]]', '{S,M,L,XL}', '[["S",110,70],["M",116,72],["L",122,74],["XL",128,76]]', 'jacket'),
+('Rok Plisket Senja', 'Bawahan', 189000, 'Rok panjang plisket dengan pinggang karet penuh. Ringan dan mengikuti gerak.', 'Plisket premium, lipitan tahan cuci', 'Cuci tangan, jemur digantung', '[["Terakota","#B8664A"],["Zaitun","#7B7F4E"],["Hitam","#2B2530"]]', '{S,M,L,XL}', '[["S",64,88],["M",68,90],["L",72,92],["XL",76,94]]', 'skirt');
