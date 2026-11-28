@@ -1,0 +1,11 @@
+{
+  "name": "Lookbook Koleksi Baju",
+  "short_name": "Koleksi",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F2F2F7",
+  "theme_color": "#5B2A4E",
+  "icons": [
+    { "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }
+  ]
+}
